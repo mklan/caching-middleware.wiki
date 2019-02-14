@@ -1,6 +1,3 @@
-v1:
-
-One small step for 
 ```diff
 - const { createCache, createCacheMiddleware } = require('caching-middleware');
 + const createCacheMiddleware = require('caching-middleware');
